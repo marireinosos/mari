@@ -29,7 +29,7 @@ Baby, if your love is in trouble
 When you know, you know
 When you know, you know
 It kinda makes me laugh
-Running down that path
+Running down that path 
 When you're good, it's gold
 'Cause when you know, you know
 A word to all my friends
